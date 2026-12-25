@@ -47,7 +47,8 @@ data/mcp-runs/
 data/x_cookies_*.json
 data/wechat_session.json
 
-docs/_posts/*.md
+# Keep docs/_posts/*.md tracked for personal GitHub Pages publishing
+# docs/_posts/*.md
 
 # Logs
 logs/*.log
